@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/akhilreddy-008/LEETCODE/tree/master/0049-group-anagrams) |
+| [0187-repeated-dna-sequences](https://github.com/akhilreddy-008/LEETCODE/tree/master/0187-repeated-dna-sequences) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/akhilreddy-008/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akhilreddy-008/LEETCODE/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0567-permutation-in-string](https://github.com/akhilreddy-008/LEETCODE/tree/master/0567-permutation-in-string) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/akhilreddy-008/LEETCODE/tree/master/0049-group-anagrams) |
+| [0187-repeated-dna-sequences](https://github.com/akhilreddy-008/LEETCODE/tree/master/0187-repeated-dna-sequences) |
 | [0567-permutation-in-string](https://github.com/akhilreddy-008/LEETCODE/tree/master/0567-permutation-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/akhilreddy-008/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Two Pointers
@@ -88,8 +90,29 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/akhilreddy-008/LEETCODE/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/akhilreddy-008/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0567-permutation-in-string](https://github.com/akhilreddy-008/LEETCODE/tree/master/0567-permutation-in-string) |
 | [0930-binary-subarrays-with-sum](https://github.com/akhilreddy-008/LEETCODE/tree/master/0930-binary-subarrays-with-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/akhilreddy-008/LEETCODE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/akhilreddy-008/LEETCODE/tree/master/0187-repeated-dna-sequences) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/akhilreddy-008/LEETCODE/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/akhilreddy-008/LEETCODE/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/akhilreddy-008/LEETCODE/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/akhilreddy-008/LEETCODE/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
