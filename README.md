@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/akhilreddy-008/LEETCODE/tree/master/0009-palindrome-number) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/akhilreddy-008/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Stack
 |  |
